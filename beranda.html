@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Beranda Galak189 | Slot Online</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Galak189 Slot Online Terpercaya, Deposit & Withdraw Cepat, Promo Menarik">
+<meta name="keywords" content="Galak189, slot online, judi slot, deposit cepat, withdraw">
+<meta name="robots" content="index, follow">
+
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#0b0b0b;
+color:#fff;
+overflow-x:hidden;
+padding-bottom:70px;
+}
+
+/* ===== TOP BAR ===== */
+.topbar{
+position:fixed;
+top:0;left:0;right:0;
+height:60px;
+background:#111;
+display:flex;
+align-items:center;
+justify-content:center;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.8);
+}
+
+.menu-btn{
+position:absolute;
+left:15px;
+font-size:32px;
+cursor:pointer;
+}
+
+.topbar img{
+height:57px;
+}
+
+/* ===== USER BOX ===== */
+.user-box{
+margin:20px 10px 0;
+background:#151515;
+border-radius:12px;
+padding:12px 15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 0 10px rgba(0,0,0,.7);
+}
+
+.user-info strong{
+font-size:16px;
+display:block;
+}
+
+.user-info span{
+font-size:12px;
+opacity:.7;
+}
+
+.saldo{
+font-size:16px;
+font-weight:bold;
+color:#ff9800;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+position:fixed;
+top:60px;                 /* TINGGI TOP BAR */
+left:-260px;
+width:260px;
+height:calc(100vh - 125px); /* 60px topbar + 65px bottom nav */
+background:#ffffff;
+color:#000;
+padding:20px 15px;
+transition:.3s;
+z-index:1001;
+overflow-y:auto;
+box-shadow:4px 0 15px rgba(0,0,0,.3);
+}
+.sidebar.active{left:0}
+.sidebar.active{left:0}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+.box{
+background:#f1f1f1;
+border-radius:12px;
+padding:18px 10px;
+text-align:center;
+cursor:pointer;
+transition:.25s;
+font-size:14px;
+}
+.box i{
+font-size:24px;
+display:block;
+margin-bottom:6px;
+color:#111;
+}
+.box:hover{
+background:#ff9800;
+color:#000;
+}
+
+/* ===== OVERLAY ===== */
+.overlay{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.6);
+display:none;
+z-index:998;
+}
+.overlay.show{display:block}
+
+
+/* ===== BOTTOM NAV ===== */
+.bottom-nav{
+position:fixed;
+bottom:0;left:0;right:0;
+height:65px;
+background:linear-gradient(
+  135deg,
+  #ffcc66,
+  #ff9800,
+  #ffd700,
+  #ff9800
+);
+box-shadow:0 0 12px rgba(255,152,0,.6);
+display:flex;
+justify-content:space-around;
+align-items:center;
+z-index:1000;
+box-shadow:0 -2px 10px rgba(0,0,0,.8);
+}
+
+.bottom-nav .nav-item {
+    text-align: center;
+    font-size: 12px;
+    color: #fff;           /* pastikan teks putih */
+    text-decoration: none;  /* hilangkan garis bawah link */
+}
+
+.bottom-nav .nav-item i {
+    font-size: 22px;
+    display: block;
+    color: #fff;            /* ikon putih */
+}
+
+.nav-item:hover,
+.nav-item:active{
+color:#ff9800;
+}
+/* ===== FLOATING GIF WRAPPER ===== */
+.floating-wrap{
+position:fixed;
+left:8px;             /* kiri mentok tapi aman */
+bottom:220px;         /* di atas bottom nav */
+z-index:999;
+}
+
+/* FRAME EMAS */
+.floating-frame{
+padding:4px;
+border-radius:16px;
+background:linear-gradient(
+  135deg,
+  #ffcc66,
+  #ff9800,
+  #ffd700,
+  #ff9800
+);
+box-shadow:0 0 12px rgba(255,152,0,.6);
+}
+
+/* GIF */
+.floating-frame img{
+width:68px;
+display:block;
+border-radius:12px;   /* melengkung lembut */
+background:#000;
+}
+/* ===== SLIDER (FIX RATIO) ===== */
+.slider{
+margin-top:60px;
+width:100%;
+aspect-ratio:600/206;
+overflow:hidden;
+background:#000;
+}
+.slides{
+display:flex;
+height:100%;
+transition:transform .5s ease;
+}
+.slides img{
+width:100%;
+height:100%;
+object-fit:contain; /* INI KUNCI ANTI ZOOM */
+flex-shrink:0;
+}
+        /* MARQUEE */
+.marquee {
+  background: linear-gradient(
+  135deg,
+  #ffcc66,
+  #ff9800,
+  #ffd700,
+  #ff9800
+);
+box-shadow:0 0 12px rgba(255,152,0,.6);
+
+  margin-top: 5px;
+  color: #222;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  font-size: 2px;
+  padding: 1px 0;
+  font-weight: bold;
+  position: relative;
+}
+.marquee p {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 15s linear infinite;
+}
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+/* ===== GAME GRID ===== */
+.game-title{
+text-align:center;
+color:gold;
+margin:10px 0;
+}
+.game-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+padding:10px;
+}
+.game-item{
+background:#111;
+border-radius:14px;
+overflow:hidden;
+}
+.game-item img{
+width:100%;
+display:block;
+}
+.togel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 120px);
+    grid-template-rows: repeat(3, 120px);
+    gap: 12px;
+    margin: 20px auto;
+    justify-content: center;
+}
+
+.togel-box {
+    background: #111;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(255, 152, 0, 0.6);
+    transition: 0.25s;
+    padding: 8px;
+    color: gold;
+}
+
+.togel-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 14px rgba(255, 152, 0, 1);
+}
+
+.togel-name {
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: #ffcc66;
+    font-weight: bold;
+}
+
+.togel-number {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.togel-timer {
+    font-size: 14px;
+    color: #fff;
+    background: #222;
+    padding: 2px 6px;
+    border-radius: 6px;
+    margin-top: 4px;
+}
+.paraf {
+  background-color: #2B2A30;
+  padding-left: 5px;
+}
+.h2fix {
+  font-size: 12px;
+}
+.Permainan {
+  margin-top: 100px;
+}
+span {
+  margin: 0 30px; /* Jarak kiri-kanan antar teks */
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+ .footer-links {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin-top: 50px;
+  }
+
+  .footer-links a {
+    color: #777;
+    text-decoration: none;
+    margin: 0 15px;
+  }
+
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+ .footer-links p {
+   margin-top: 10px;
+   font-size: 12px;
+   color: #777;
+   margin-top: 100px;
+   
+}
+
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+<i class="fas fa-bars menu-btn" onclick="openSidebar()"></i>
+<img src="logo.png" alt="Galak189">
+</div>
+<!-- BANNER SLIDER -->
+  <!-- SLIDER BANNER -->
+  <div class="slider">
+    <div class="slides">
+      <img src="Banner1.jpg" alt="Banner 1">
+      <img src="Banner2.jpg" alt="Banner 2">
+      <img src="Banner3.jpg" alt="Banner 3">
+      <img src="Banner4.jpg" alt="Banner 4">
+      <img src="Banner5.jpg" alt="Banner 5">
+      <img src="Banner7.jpg" alt="Banner 6">
+    </div>
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+  <!-- MARQUEE TEXT -->
+<div class="marquee">
+  <p>🎉 Selamat datang di GALAK 189 Nikmati bonus deposit 100% untuk member baru 🎁 | Event Turnamen Slot berhadiah total 50 Juta 💰 | Jangan lewatkan promo cashback setiap hari 🔥</p>
+</div>
+<!-- USER INFO -->
+<div class="user-box">
+  <div class="user-info">
+    <strong id="username">User</strong>
+    <span>Saldo</span>
+  </div>
+  <div class="saldo">Rp 0.00</div>
+</div>
+
+<!-- GAME GRID -->
+<div class="game-grid">
+  <div class="game-item" onclick="openGame('game1.html')"><img src="k1.jpg"></div>
+  <div class="game-item" onclick="openGame('game2.html')"><img src="k2.jpg"></div>
+  <div class="game-item" onclick="openGame('404.html')"><img src="k3.jpg"></div>
+  <div class="game-item" onclick="openGame('404.html')"><img src="k4.jpg"></div>
+  <div class="game-item" onclick="openGame('404.html')"><img src="k5.jpg"></div>
+  <div class="game-item" onclick="openGame('404.html')"><img src="k6.jpg"></div>
+  <div class="game-item" onclick="openGame('404.html')"><img src="k7.jpg"></div>
+  <div class="game-item" onclick="openGame('404.html')"><img src="k8.jpg"></div>
+  <div class="game-item" onclick="openGame('404.html')"><img src="k9.jpg"></div>
+  <div class="game-item" onclick="openGame('404.html')"><img src="k10.jpg"></div>
+</div>
+<h2 style="text-align:center; color: gold;">Togel</h2>
+
+<div class="togel-grid">
+  <!-- Kotak 1 -->
+  <div class="togel-box">
+    <div class="togel-name">HongKong</div>
+    <div class="togel-number">4082</div>
+    <div class="togel-timer" id="timer1"></div>
+  </div>
+  <!-- Kotak 2 -->
+  <div class="togel-box">
+    <div class="togel-name">HongKong</div>
+    <div class="togel-number">5193</div>
+    <div class="togel-timer" id="timer2"></div>
+  </div>
+  <!-- Kotak 3 -->
+  <div class="togel-box">
+    <div class="togel-name">Binggo 04</div>
+    <div class="togel-number">6374</div>
+    <div class="togel-timer" id="timer3"></div>
+  </div>
+  <!-- Kotak 4 -->
+  <div class="togel-box">
+    <div class="togel-name">Bingo 03</div>
+    <div class="togel-number">2841</div>
+    <div class="togel-timer" id="timer4"></div>
+  </div>
+  <!-- Kotak 5 -->
+  <div class="togel-box">
+    <div class="togel-name">5D Toto Macu</div>
+    <div class="togel-number">9502</div>
+    <div class="togel-timer" id="timer5"></div>
+  </div>
+  <!-- Kotak 6 -->
+  <div class="togel-box">
+    <div class="togel-name">4D Toto Macu</div>
+    <div class="togel-number">7163</div>
+    <div class="togel-timer" id="timer6"></div>
+  </div>
+  <!-- Kotak 7 -->
+  <div class="togel-box">
+    <div class="togel-name">China</div>
+    <div class="togel-number">8320</div>
+    <div class="togel-timer" id="timer7"></div>
+  </div>
+  <!-- Kotak 8 -->
+  <div class="togel-box">
+    <div class="togel-name">King Kong 04</div>
+    <div class="togel-number">4917</div>
+    <div class="togel-timer" id="timer8"></div>
+  </div>
+  <!-- Kotak 9 -->
+  <div class="togel-box">
+    <div class="togel-name">Tahiland</div>
+    <div class="togel-number">2058</div>
+    <div class="togel-timer" id="timer9"></div>
+  </div>
+</div>
+<!-- SIDEBAR -->
+<div
+class="sidebar" id="sidebar">
+  <div class="grid">
+    <div class="box"><i class="fas fa-user"></i>Akun</div>
+    <div class="box"><i class="fas fa-clock"></i>Riwayat</div>
+    <div class="box"><i class="fas fa-wallet"></i>Deposit</div>
+    <div class="box"><i class="fas fa-money-bill-wave"></i>Withdraw</div>
+    <div class="box"><i class="fas fa-gift"></i>Promo</div>
+    <div class="box" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</div>
+  </div>
+</div>
+
+
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="closeAll()"></div>
+
+<div class="paraf">
+  <h1>GALAK 189: SITUS GAME ONLINE & POPULER TERPERCAYA </h1>
+<div class="h2fix"><h2>GALAK 189 Situa Slot Online & Terpercaya Sepanjang Masa!</h2></div>
+<p>Dunia game online terus berkembang pesat dengan berbagai inovasi teknologi yang menghadirkan pengalaman bermain yang lebih seru dan interaktif. <p>Salah satu platform yang semakin populer di kalangan gamer adalah GALAK189.</p> <p>Situs ini menawarkan berbagai fitur unggulan, koleksi game berkualitas, serta sistem keamanan yang canggih.</p> Artikel ini akan membahas berbagai aspek dari GALAK189, termasuk keunggulan, cara login, dan link alternatif untuk akses mudah.</p>
+<p>Mengapa Memilih GALAK189?
+
+<p>a. Platform Terpercaya dengan Keamanan Terbaik</p>
+
+GALAK189 merupakan platform game online yang telah mendapatkan sertifikasi keamanan tingkat tinggi, memastikan bahwa setiap pengguna dapat bermain dengan aman dan nyaman.</p>
+<p>b. Koleksi Game yang Beragam</p>
+<p>Berbagai jenis game tersedia di GALAK189, mulai dari:</p>
+<p>Game Multiplayer – Bermain dengan teman atau lawan dari berbagai negara.</p>
+<p>Game RPG (Role-Playing Game) – Jelajahi dunia fantasi dengan karakter favorit.</p>
+<p>Game Battle Royale – Uji kemampuan bertahan hidup di medan pertempuran.</p>
+<p>Game Simulasi – Bangun dan kelola dunia virtual sesuai kreativitas Anda.</p>
+<p>Game Petualangan – Nikmati alur cerita yang menarik dan menantang.</p>
+<p>c. Antarmuka yang User-Friendly</p>
+<p>Tampilan website dan aplikasi GALAK189 dirancang agar mudah digunakan oleh semua pemain, baik pemula maupun profesional.</p>
+<p>d. Fitur Keamanan Berlapis</p>
+<p>Dengan sistem enkripsi terbaru, GALAK189 memastikan keamanan data pengguna, termasuk perlindungan terhadap akses tidak sah.</p>
+<p>Cara Login ke GALAK189</p>
+
+<p>Bagi pengguna yang ingin mengakses platform ini, berikut langkah-langkah login yang mudah:</p>
+
+<p>1.Kunjungi situs resmi GALAK189.</p>
+<p>2.Masukkan username dan password yang telah terdaftar.
+<p>3.Klik tombol login untuk masuk ke akun.</p>
+<p>4.Jika mengalami kesulitan, gunakan fitur bantuan atau cek link alternatif untuk akses lebih mudah.</p>
+
+<p>Link Alternatif GALAK189 untuk Akses Mudah</p>
+
+<p>Agar pengguna tetap dapat mengakses situs meskipun ada pembaruan atau perawatan server, GALAK189 menyediakan beberapa link alternatif galak189 yang dapat digunakan. </p> <p>Hal ini memastikan pengalaman bermain yang tidak terganggu.</p>
+
+<p>Fitur Unggulan GALAK189</p>
+
+<p>a. Sistem Matchmaking yang Akurat</p>
+
+GALAK189 menggunakan algoritma canggih untuk mencocokkan pemain berdasarkan tingkat keterampilan mereka, sehingga setiap pertandingan menjadi lebih seimbang.
+
+<p>b. Update Game Secara Berkala</p>
+
+Game yang tersedia di GALAK189 terus diperbarui dengan konten baru, fitur tambahan, dan peningkatan kualitas permainan.
+<p>c. Customer Support 24/7</p>
+
+Dukungan pelanggan yang tersedia sepanjang waktu memastikan bahwa setiap permasalahan yang dialami pengguna dapat diselesaikan dengan cepat.
+
+<p>d. Mode Turnamen dan Event Eksklusif</p>
+
+GALAK189 secara rutin mengadakan turnamen dengan hadiah menarik, serta event khusus yang memberikan pengalaman bermain lebih seru.
+
+<p>Tips Bermain di GALAK189 Agar Lebih Kompetitif</p>
+
+<p>a. Pastikan Koneksi Internet Stabil</p>
+
+Internet yang lancar sangat penting agar permainan tidak mengalami lag atau gangguan teknis lainnya.
+
+<p>b. Manfaatkan Fitur Komunitas</p>
+
+Bergabung dengan komunitas gaming di GALAK189 dapat membantu dalam berbagi strategi dan pengalaman bermain.
+
+<p>c. Ikuti Event dan Turnamen</p>
+
+Dengan mengikuti berbagai event, pemain bisa mendapatkan hadiah menarik dan meningkatkan keterampilan bermain mereka.
+
+<p>d. Pelajari Strategi Game yang Dimainkan</p>
+
+Memahami mekanisme dan teknik bermain yang tepat dapat meningkatkan peluang kemenangan dalam berbagai game.
+
+<p>e. Gunakan Peralatan Gaming yang Mendukung</p>
+
+Headset berkualitas, mouse gaming, dan keyboard mekanik dapat meningkatkan kenyamanan dan performa bermain.
+
+<p>Tren Game Online di Tahun 2025</p>
+
+Industri game online terus mengalami perkembangan dengan berbagai inovasi teknologi seperti:
+
+<p>•Grafik Ultra-Realistik – Penggunaan teknologi ray tracing untuk visual yang lebih tajam dan mendetail.</p>
+<p>•Integrasi AI dalam Game – Karakter non-pemain (NPC) semakin pintar dengan kecerdasan buatan.</p>
+•Realitas Virtual (VR) dan Augmented Reality (AR) – Menawarkan pengalaman gaming yang lebih interaktif dan imersif.
+<p>•Cloud Gaming – Memungkinkan pengguna bermain tanpa perlu perangkat dengan spesifikasi tinggi.</p>
+GALAK189 adalah pilihan terbaik bagi para gamer yang mencari platform game online yang terpercaya, aman, dan memiliki fitur terbaik. Dengan berbagai keunggulan, mulai dari koleksi game yang luas, fitur keamanan canggih, hingga turnamen eksklusif, GALAK189 menjadi salah satu platform gaming yang layak dipilih di tahun 2025. Pastikan Anda selalu mengakses situs melalui link resmi dan alternatif yang disediakan untuk pengalaman bermain yang optimal.
+
+<p>Dengan inovasi terbaru dan berbagai fitur unggulan, GALAK189 siap menghadirkan pengalaman bermain game terbaik di masa depan. Selalu ikuti update terbaru agar tidak ketinggalan fitur dan event eksklusif yang ditawarkan.</p>
+
+<div class="Permainan"><h3>Permainan</h3></div>
+<span>Togel - Slot</span>
+<span>Casino - Game</span>
+<span>Sport - Permainan</span>
+
+
+ 
+
+
+<div class="footer-links">
+  <a href="blog.html">Blog</a>
+  <a href="faq.html">F.A.Q</a>
+  <a href="hubungi.html">Hubungi Kami</a>
+  <a href="tentang.html">Tentang Kami</a>
+  <a href="s&k.html">Syarat & Ketentuan</a>
+  <p>&copy; 2025 GALAK189. Semua Hak Dilindungi.</p>
+</div>
+
+</div>
+
+
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+  <a href="beranda.html" class="nav-item">
+    <i class="fas fa-home"></i>
+    Beranda
+  </a>
+
+  <a href="deposit.html" class="nav-item">
+    <i class="fas fa-wallet"></i>
+    Deposit / WD
+  </a>
+
+  <a href="https://direct.lc.chat/19429410/" class="nav-item">
+    <i class="fas fa-comments"></i>
+    Live Chat
+  </a>
+
+  <a href="akun.html" class="nav-item">
+    <i class="fas fa-user"></i>
+    Akun
+  </a>
+</div>
+
+<!-- FLOATING PROMO -->
+<div class="floating-wrap">
+  <a href="https://rtp-galak-189-slot.vercel.app/">
+    <div class="floating-frame">
+      <img src="gif.gif" alt="RTP Galak189">
+    </div>
+  </a>
+</div>
+
+<!-- Start of LiveChat (www.livechat.com) code -->
+<script>
+    window.__lc = window.__lc || {};
+    window.__lc.license = 19429410;
+    window.__lc.integration_name = "manual_channels";
+    window.__lc.product_name = "livechat";
+    ;(function(n,t,c){function i(n){return e._h?e._h.apply(null,n):e._q.push(n)}var e={_q:[],_h:null,_v:"2.0",on:function(){i(["on",c.call(arguments)])},once:function(){i(["once",c.call(arguments)])},off:function(){i(["off",c.call(arguments)])},get:function(){if(!e._h)throw new Error("[LiveChatWidget] You can't use getters before load.");return i(["get",c.call(arguments)])},call:function(){i(["call",c.call(arguments)])},init:function(){var n=t.createElement("script");n.async=!0,n.type="text/javascript",n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};!n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
+</script>
+<noscript><a href="https://www.livechat.com/chat-with/19429410/" rel="nofollow">Chat with us</a>, powered by <a href="https://www.livechat.com/?welcome" rel="noopener nofollow" target="_blank">LiveChat</a></noscript>
+<!-- End of LiveChat code -->
+
+<script>
+// ===== PROTEKSI LOGIN =====
+if(localStorage.getItem("login")!=="true"){
+  location.href="index.html";
+}
+
+// ===== LOAD USER =====
+const akun = JSON.parse(localStorage.getItem("akun") || "{}");
+if(akun.username){
+  document.getElementById("username").innerText = akun.username;
+}
+
+// ===== SIDEBAR =====
+const sidebar=document.getElementById("sidebar");
+const overlay=document.getElementById("overlay");
+
+function openSidebar(){
+  sidebar.classList.add("active");
+  overlay.classList.add("show");
+}
+
+function closeAll(){
+  sidebar.classList.remove("active");
+  overlay.classList.remove("show");
+}
+
+function logout(){
+  localStorage.removeItem("login");
+  location.href="index.html";
+}
+
+    // SLIDER SCRIPT
+    const slides = document.querySelector('.slides');
+    const images = document.querySelectorAll('.slides img');
+    const prevBtn = document.querySelector('.prev');
+    const nextBtn = document.querySelector('.next');
+
+    let index = 0;
+
+    function showSlide(i) {
+      index = (i + images.length) % images.length;
+      slides.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    function nextSlide() { showSlide(index + 1); }
+    function prevSlide() { showSlide(index - 1); }
+
+    nextBtn.addEventListener('click', nextSlide);
+    prevBtn.addEventListener('click', prevSlide);
+
+    // Auto jalan 4 detik
+    setInterval(nextSlide, 4000);
+    
+    function openGame(page){
+  const isLogin = localStorage.getItem("login");
+
+  if(isLogin === "true"){
+    window.location.href = page;
+  }else{
+    alert("⚠️ Silakan login terlebih dahulu untuk masuk ke permainan");
+    openLogin(); // munculkan modal login
+  }
+}
+function startTimers() {
+  const timers = 9; // 9 kotak
+  for (let i = 1; i <= timers; i++) {
+    // random tambahan 0–1 jam
+    let randomHours = Math.floor(Math.random() * 2); // 0 atau 1
+    let target = new Date().getTime() + (12 + randomHours) * 60 * 60 * 1000;
+
+    let timerId = setInterval(() => {
+      let now = new Date().getTime();
+      let distance = target - now;
+
+      let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById("timer" + i).innerText = `${hours}h ${minutes}m ${seconds}s`;
+
+      if (distance < 0) {
+        clearInterval(timerId);
+        document.getElementById("timer" + i).innerText = "Waktu Habis";
+      }
+    }, 1000);
+  }
+}
+
+// panggil saat halaman dimuat
+window.onload = startTimers;
+</script>
+</script>
+
+</body>
+</html>

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Galak189 Slot Online Terpercaya</title>
+
+<!-- SEO -->
+<meta name="description" content="Galak189 Slot Online Terpercaya. Daftar & Login untuk menikmati promo dan permainan terbaik.">
+<meta name="keywords" content="Galak189, slot online, Galak189 slot online, judi slot">
+<meta name="robots" content="index, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#0b0b0b;
+color:#fff;
+padding-bottom:70px;
+overflow-x:hidden;
+}
+
+/* ===== TOP BAR ===== */
+.topbar{
+position:fixed;
+top:0;left:0;right:0;
+height:60px;
+background:#111;
+display:flex;
+align-items:center;
+justify-content:center;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.8);
+}
+.menu-btn{
+position:absolute;
+left:15px;
+font-size:32px;
+cursor:pointer;
+}
+.topbar img{height:55px}
+
+/* ===== SLIDER (FIX RATIO) ===== */
+.slider{
+margin-top:60px;
+width:100%;
+aspect-ratio:600/206;
+overflow:hidden;
+background:#000;
+}
+.slides{
+display:flex;
+height:100%;
+transition:transform .5s ease;
+}
+.slides img{
+width:100%;
+height:100%;
+object-fit:contain; /* INI KUNCI ANTI ZOOM */
+flex-shrink:0;
+}
+
+        /* MARQUEE */
+.marquee {
+  background: linear-gradient(
+  135deg,
+  #ffcc66,
+  #ff9800,
+  #ffd700,
+  #ff9800
+);
+box-shadow:0 0 12px rgba(255,152,0,.6);
+
+  margin-top: 5px;
+  color: #222;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  font-size: 2px;
+  padding: 1px 0;
+  font-weight: bold;
+  position: relative;
+}
+.marquee p {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 15s linear infinite;
+}
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ===== AUTH BUTTON ===== */
+.auth-buttons{
+display:flex;
+gap:12px;
+padding:12px;
+}
+.btn-auth{
+flex:1;
+padding:14px 0;
+border-radius:12px;
+border:none;
+font-weight:bold;
+cursor:pointer;
+}
+.daftar{
+background:linear-gradient(135deg,#ffcc66,#ff9800,#ffd700);
+}
+.masuk{
+background:#1f1f1f;
+border:1px solid #ff9800;
+color:#fff;
+}
+
+/* ===== GAME GRID ===== */
+.game-title{
+text-align:center;
+color:gold;
+margin:10px 0;
+}
+.game-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+padding:10px;
+}
+.game-item{
+background:#111;
+border-radius:14px;
+overflow:hidden;
+}
+.game-item img{
+width:100%;
+display:block;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+position:fixed;
+top:60px;
+left:-260px;
+width:260px;
+height:calc(100vh - 60px);
+background:#fff;
+color:#000;
+padding:15px;
+transition:.3s;
+z-index:1200;
+}
+.sidebar.active{left:0}
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+.box{
+background:#f1f1f1;
+border-radius:12px;
+padding:15px 10px;
+text-align:center;
+cursor:pointer;
+}
+.box i{
+font-size:22px;
+margin-bottom:6px;
+display:block;
+}
+
+/* ===== OVERLAY ===== */
+.overlay{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.6);
+display:none;
+z-index:1100;
+}
+.overlay.show{display:block}
+
+/* ===== LOGIN MODAL ===== */
+.modal{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.75);
+display:none;
+align-items:center;
+justify-content:center;
+z-index:2000;
+}
+.modal.show{display:flex}
+.modal-box{
+background:#111;
+padding:22px;
+width:320px;
+border-radius:14px;
+}
+.modal-box input{
+width:100%;
+padding:12px;
+margin:8px 0;
+border-radius:8px;
+border:none;
+}
+.btn{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#ff9800;
+font-weight:bold;
+}
+
+/* ===== BOTTOM NAV ===== */
+.bottom-nav{
+position:fixed;
+bottom:0;left:0;right:0;
+height:65px;
+background: linear-gradient(
+  135deg,
+  #ffcc66,
+  #ff9800,
+  #ffd700,
+  #ff9800
+);
+display:flex;
+justify-content:space-around;
+align-items:center;
+}
+.nav-item{
+text-align:center;
+font-size:12px;
+}
+.nav-item i{
+font-size:22px;
+display:block;
+}
+.modal-box{
+  position: relative;
+}
+
+.close-btn{
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 22px;
+  cursor: pointer;
+  color: #555;
+}
+
+.close-btn:hover{
+  color: red;
+}
+/* ===== FLOATING GIF WRAPPER ===== */
+.floating-wrap{
+position:fixed;
+left:8px;             /* kiri mentok tapi aman */
+bottom:220px;         /* di atas bottom nav */
+z-index:999;
+}
+
+/* FRAME EMAS */
+.floating-frame{
+padding:4px;
+border-radius:16px;
+background:linear-gradient(
+  135deg,
+  #ffcc66,
+  #ff9800,
+  #ffd700,
+  #ff9800
+);
+box-shadow:0 0 12px rgba(255,152,0,.6);
+}
+
+/* GIF */
+.floating-frame img{
+width:68px;
+display:block;
+border-radius:12px;   /* melengkung lembut */
+background:#000;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+<i class="fas fa-bars menu-btn" onclick="openSidebar()"></i>
+<img src="logo.png" alt="Galak189">
+</div>
+
+<!-- SLIDER -->
+<div class="slider">
+<div class="slides">
+<img src="Banner1.jpg">
+<img src="Banner2.jpg">
+<img src="Banner3.jpg">
+<img src="Banner4.jpg">
+<img src="Banner5.jpg">
+<img src="Banner7.jpg">
+</div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee">
+<p>🎉 Selamat datang di GALAK189 | Bonus Deposit & Promo Menarik Setiap Hari 🎁</p>
+</div>
+
+<!-- AUTH -->
+<div class="auth-buttons">
+<button class="btn-auth daftar" onclick="location.href='daftar.html'">Daftar</button>
+<button class="btn-auth masuk" onclick="openLogin()">Masuk</button>
+</div>
+
+<h3 class="game-title">PROVIDER GAME GALAK189</h3>
+
+<!-- GAME GRID -->
+<div class="game-grid">
+<div class="game-item" onclick="needLogin()"><img src="k1.jpg"></div>
+<div class="game-item" onclick="needLogin()"><img src="k2.jpg"></div>
+<div class="game-item" onclick="needLogin()"><img src="k3.jpg"></div>
+<div class="game-item" onclick="needLogin()"><img src="k4.jpg"></div>
+<div class="game-item" onclick="needLogin()"><img src="k5.jpg"></div>
+<div class="game-item" onclick="needLogin()"><img src="k6.jpg"></div>
+<div class="game-item" onclick="needLogin()"><img src="k7.jpg"></div>
+<div class="game-item" onclick="needLogin()"><img src="k8.jpg"></div>
+<div class="game-item" onclick="needLogin()"><img src="k9.jpg"></div>
+<div class="game-item" onclick="needLogin()"><img src="k10.jpg"></div>
+</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+<div class="grid">
+<div class="box"><i class="fas fa-user"></i>Akun</div>
+<div class="box"><i class="fas fa-clock"></i>Riwayat</div>
+<div class="box" onclick="openLogin()"><i class="fas fa-sign-in-alt"></i>Masuk</div>
+<div class="box" onclick="location.href='daftar.html'"><i class="fas fa-user-plus"></i>Daftar</div>
+<div class="box"><i class="fas fa-gift"></i>Promo</div>
+</div>
+</div>
+
+<div class="overlay" id="overlay" onclick="closeAll()"></div>
+
+<!-- LOGIN MODAL -->
+<div class="modal" id="loginModal">
+  <div class="modal-box">
+    <span class="close-btn" onclick="closeLogin()">×</span>
+
+    <h3>Login Akun</h3>
+    <input id="loginUser" placeholder="Username">
+    <input id="loginPass" type="password" placeholder="Password">
+    <button class="btn" onclick="login()">Login</button>
+  </div>
+</div>
+
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+<div class="nav-item"><i class="fas fa-home"></i>Beranda</div>
+<div class="nav-item"><i class="fas fa-wallet"></i>Deposit</div>
+<div class="nav-item"><i class="fas fa-comments"></i>Live Chat</div>
+</div>
+
+<!-- FLOATING PROMO -->
+<div class="floating-wrap">
+  <a href="https://rtp-galak-189-slot.vercel.app/">
+    <div class="floating-frame">
+      <img src="gif.gif" alt="RTP Galak189">
+    </div>
+  </a>
+</div>
+<!-- Start of LiveChat (www.livechat.com) code -->
+<script>
+    window.__lc = window.__lc || {};
+    window.__lc.license = 19429410;
+    window.__lc.integration_name = "manual_channels";
+    window.__lc.product_name = "livechat";
+    ;(function(n,t,c){function i(n){return e._h?e._h.apply(null,n):e._q.push(n)}var e={_q:[],_h:null,_v:"2.0",on:function(){i(["on",c.call(arguments)])},once:function(){i(["once",c.call(arguments)])},off:function(){i(["off",c.call(arguments)])},get:function(){if(!e._h)throw new Error("[LiveChatWidget] You can't use getters before load.");return i(["get",c.call(arguments)])},call:function(){i(["call",c.call(arguments)])},init:function(){var n=t.createElement("script");n.async=!0,n.type="text/javascript",n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};!n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
+</script>
+<noscript><a href="https://www.livechat.com/chat-with/19429410/" rel="nofollow">Chat with us</a>, powered by <a href="https://www.livechat.com/?welcome" rel="noopener nofollow" target="_blank">LiveChat</a></noscript>
+<!-- End of LiveChat code -->
+
+
+
+<script>
+function closeLogin(){
+  document.getElementById("loginModal").style.display = "none";
+}
+
+/* SIDEBAR */
+const sidebar=document.getElementById("sidebar");
+const overlay=document.getElementById("overlay");
+const modal=document.getElementById("loginModal");
+
+function openSidebar(){
+sidebar.classList.add("active");
+overlay.classList.add("show");
+}
+function closeAll(){
+sidebar.classList.remove("active");
+overlay.classList.remove("show");
+modal.classList.remove("show");
+}
+function openLogin(){
+closeAll();
+modal.classList.add("show");
+}
+
+/* LOGIN */
+function login(){
+const akun=JSON.parse(localStorage.getItem("akun"));
+if(!akun||loginUser.value!==akun.username||loginPass.value!==akun.password){
+alert("Username atau password salah");
+return;
+}
+localStorage.setItem("login","true");
+location.href="beranda.html";
+}
+
+/* PROTECT */
+function needLogin(){
+alert("Silakan login terlebih dahulu");
+}
+
+/* SLIDER AUTO */
+const slides=document.querySelector(".slides");
+const imgs=document.querySelectorAll(".slides img");
+let idx=0;
+setInterval(()=>{
+idx=(idx+1)%imgs.length;
+slides.style.transform=`translateX(-${idx*100}%)`;
+},3000);
+</script>
+
+</body>
+</html>

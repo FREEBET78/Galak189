@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>PG SOFT - GALAK189 SLOT GACOR TERPERCAYA</title>
+
+<!-- SEO -->
+<meta name="description" content="Galak189 Slot Online Terpercaya. Daftar & Login untuk menikmati promo dan permainan terbaik.">
+<meta name="keywords" content="Galak189, slot online, Galak189 slot online, judi slot">
+<meta name="robots" content="index, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#0b0b0b;
+color:#fff;
+padding-bottom:70px;
+overflow-x:hidden;
+}
+
+/* ===== TOP BAR ===== */
+.topbar{
+position:fixed;
+top:0;left:0;right:0;
+height:60px;
+background:#111;
+display:flex;
+align-items:center;
+justify-content:center;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.8);
+}
+.menu-btn{
+position:absolute;
+left:15px;
+font-size:32px;
+cursor:pointer;
+}
+.topbar img{height:55px}
+
+/* ===== SLIDER (FIX RATIO) ===== */
+.slider{
+margin-top:60px;
+width:100%;
+aspect-ratio:600/206;
+overflow:hidden;
+background:#000;
+}
+.slides{
+display:flex;
+height:100%;
+transition:transform .5s ease;
+}
+.slides img{
+width:100%;
+height:100%;
+object-fit:contain; /* INI KUNCI ANTI ZOOM */
+flex-shrink:0;
+}
+
+        /* MARQUEE */
+.marquee {
+  background: linear-gradient(
+  135deg,
+  #ffcc66,
+  #ff9800,
+  #ffd700,
+  #ff9800
+);
+box-shadow:0 0 12px rgba(255,152,0,.6);
+
+  margin-top: 5px;
+  color: #222;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  font-size: 2px;
+  padding: 1px 0;
+  font-weight: bold;
+  position: relative;
+}
+.marquee p {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 15s linear infinite;
+}
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ===== AUTH BUTTON ===== */
+.auth-buttons{
+display:flex;
+gap:12px;
+padding:12px;
+}
+.btn-auth{
+flex:1;
+padding:14px 0;
+border-radius:12px;
+border:none;
+font-weight:bold;
+cursor:pointer;
+}
+.daftar{
+background:linear-gradient(135deg,#ffcc66,#ff9800,#ffd700);
+}
+.masuk{
+background:#1f1f1f;
+border:1px solid #ff9800;
+color:#fff;
+}
+
+/* ===== GAME GRID ===== */
+.game-title{
+text-align:center;
+color:gold;
+margin:10px 0;
+}
+.game-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+padding:10px;
+}
+.game-item{
+background:#111;
+border-radius:14px;
+overflow:hidden;
+}
+.game-item img{
+width:100%;
+display:block;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+position:fixed;
+top:60px;
+left:-260px;
+width:260px;
+height:calc(100vh - 60px);
+background:#fff;
+color:#000;
+padding:15px;
+transition:.3s;
+z-index:1200;
+}
+.sidebar.active{left:0}
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+.box{
+background:#f1f1f1;
+border-radius:12px;
+padding:15px 10px;
+text-align:center;
+cursor:pointer;
+}
+.box i{
+font-size:22px;
+margin-bottom:6px;
+display:block;
+}
+
+/* ===== OVERLAY ===== */
+.overlay{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.6);
+display:none;
+z-index:1100;
+}
+.overlay.show{display:block}
+
+/* ===== LOGIN MODAL ===== */
+.modal{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.75);
+display:none;
+align-items:center;
+justify-content:center;
+z-index:2000;
+}
+.modal.show{display:flex}
+.modal-box{
+background:#111;
+padding:22px;
+width:320px;
+border-radius:14px;
+}
+.modal-box input{
+width:100%;
+padding:12px;
+margin:8px 0;
+border-radius:8px;
+border:none;
+}
+.btn{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#ff9800;
+font-weight:bold;
+}
+
+/* ===== BOTTOM NAV ===== */
+.bottom-nav{
+position:fixed;
+bottom:0;left:0;right:0;
+height:65px;
+background: linear-gradient(
+  135deg,
+  #ffcc66,
+  #ff9800,
+  #ffd700,
+  #ff9800
+);
+display:flex;
+justify-content:space-around;
+align-items:center;
+}
+.bottom-nav .nav-item {
+    text-align: center;
+    font-size: 12px;
+    color: #fff;           /* pastikan teks putih */
+    text-decoration: none;  /* hilangkan garis bawah link */
+}
+
+.bottom-nav .nav-item i {
+    font-size: 22px;
+    display: block;
+    color: #fff;            /* ikon putih */
+}
+/* ===== SLIDER (FIX RATIO) ===== */
+.slider{
+margin-top:60px;
+width:100%;
+aspect-ratio:600/206;
+overflow:hidden;
+background:#000;
+}
+.slides{
+display:flex;
+height:100%;
+transition:transform .5s ease;
+}
+.slides img{
+width:100%;
+height:100%;
+object-fit:contain; /* INI KUNCI ANTI ZOOM */
+flex-shrink:0;
+}
+
+        /* MARQUEE */
+.marquee {
+  background: linear-gradient(
+  135deg,
+  #ffcc66,
+  #ff9800,
+  #ffd700,
+  #ff9800
+);
+box-shadow:0 0 12px rgba(255,152,0,.6);
+
+  margin-top: 5px;
+  color: #222;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  font-size: 2px;
+  padding: 1px 0;
+  font-weight: bold;
+  position: relative;
+}
+.marquee p {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 15s linear infinite;
+}
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+.game-grid-3x3{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+  padding:10px;
+  margin-top:5px;
+}
+.game-item{
+  background:#111;
+  border-radius:12px;
+  overflow:hidden;
+  text-align:center;
+  cursor:pointer;
+}
+.game-item img{
+  width:100%;
+  display:block;
+  border-radius:10px;
+}
+.game-name{
+  color:gold;
+  margin:6px 0 4px 0;
+  font-size:14px;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+<i class="fas fa-bars menu-btn" onclick="openSidebar()"></i>
+<img src="logo.png" alt="Galak189">
+</div>
+
+<!-- SLIDER -->
+<div class="slider">
+<div class="slides">
+<img src="Banner1.jpg">
+<img src="Banner2.jpg">
+<img src="Banner3.jpg">
+<img src="Banner4.jpg">
+<img src="Banner5.jpg">
+<img src="Banner6.jpg">
+</div>
+</div>
+<!-- MARQUEE -->
+<div class="marquee">
+<p>🎉 Selamat datang di GALAK189 | Bonus Deposit & Promo Menarik Setiap Hari 🎁</p>
+</div>
+<!-- GAME GRID 3x3 -->
+<div class="game-grid-3x3">
+  <div class="game-item" onclick="openGame('https://m.wkvytxcg8.com/65/index.html?ot=5DAB3F98-E8C0-4456-82F2-845C1A67E1DF&l=id&btt=1&ops=192d02c4ad0a7061892329a0ffaa22d5959784504akunanda959784504jxyaa&or=10cdkdsm%3Dgufidhmq8%3Dmyw&__hv=2fMEYCIQCeCnn%2BvIP2ZvOvJieKETX%2BLUXEn7g870nJBzSjCegQ7gIhAKLvla3Pb3Uimt2ljchKV3zNn8AHkz1J3oA%2BAH8%2Bti0H')">
+    <img src="1.jpg" alt="Game 1">
+    <div class="game-name">Mahjong Ways 1</div>
+  </div>
+  <div class="game-item" onclick="openGame('https://m.yziyu02by.com/135/index.html?ot=042E90C8-59BC-2D79-1D69-4C679B481F01&l=id&btt=1&ops=967a52129bf7ae15a99f3558c148ce07959784504jalat959784504jteaa&ao=05fun%3Dbfdbzgn83%3Dhtr&or=09bcjcrl%3Dsa5hd01jj%3Dlxv&__hv=2fMEUCIQC2qWiu1%2BxVUzNmNX4TuOgMA8eXxTd6Yi3LknG4V3Fc5QIgbwVdXPlPeyOXtMvk4sAlQnFiyAdlvMD0pTQ%2FIU1NCEQ%3D')">
+    <img src="2.jpg" alt="Game 2">
+    <div class="game-name">Wild Bounty Shouwdown</div>
+  </div>
+  <div class="game-item" onclick="openGame('https://m.wo3yu1sti.com/87/index.html?ot=042E90C8-59BC-2D79-1D69-4C679B481F01&l=id&btt=1&ops=967a52129bf7ae15a99f3558c148ce07959784504jalat959784504jteaa&ao=11lat%3D84zhflcf9%3Dnzx&or=17jkrkzt%3Dm2bpl1bai%3Dtfd&__hv=2fMEQCIAF3E2IEHUgXOsutGPSWLHozQFuB1K4b%2Bx1yN5BO5e6CAiAz9MZNsgyHmoNTbvjJxZTmtGONmgt920h8OoLO%2Bx1drA%3D%3D')">
+    <img src="3.jpg" alt="Game 3">
+    <div class="game-name">Treasure Of Aztec</div>
+  </div>
+  <div class="game-item" onclick="openGame('https://m.wkvytxcg8.com/74/index.html?ot=5DAB3F98-E8C0-4456-82F2-845C1A67E1DF&l=id&btt=1&ops=192d02c4ad0a7061892329a0ffaa22d5959784504akunanda959784504jxyaa&or=03vwdwlf%3Dznybwafj8%3Dfrp&__hv=2fMEYCIQCeCnn%2BvIP2ZvOvJieKETX%2BLUXEn7g870nJBzSjCegQ7gIhAKLvla3Pb3Uimt2ljchKV3zNn8AHkz1J3oA%2BAH8%2Bti0H')">
+    <img src="4.jpg" alt="Game 4">
+    <div class="game-name">Mahjong Ways 2</div>
+  </div>
+  <div class="game-item" onclick="openGame('https://m.wo3yu1sti.com/104/index.html?ot=042E90C8-59BC-2D79-1D69-4C679B481F01&l=id&btt=1&ops=967a52129bf7ae15a99f3558c148ce07959784504jalat959784504jteaa&ao=20ujc%3D84iqoulo9%3Dwig&or=04wxexmg%3Dz2ocy1onv%3Dgsq&__hv=2fMEQCIAF3E2IEHUgXOsutGPSWLHozQFuB1K4b%2Bx1yN5BO5e6CAiAz9MZNsgyHmoNTbvjJxZTmtGONmgt920h8OoLO%2Bx1drA%3D%3D')">
+    <img src="5.jpg" alt="Game 5">
+    <div class="game-name">Wild Bandito</div>
+  </div>
+  <div class="game-item" onclick="openGame('https://m.yziyu02by.com/84/index.html?ot=042E90C8-59BC-2D79-1D69-4C679B481F01&l=id&btt=1&ops=967a52129bf7ae15a99f3558c148ce07959784504jalat959784504jteaa&ao=11lat%3Dhljhfmt83%3Dnzx&or=14ghohwq%3Dxf5mi01oo%3Dqca&__hv=2fMEUCIQC2qWiu1%2BxVUzNmNX4TuOgMA8eXxTd6Yi3LknG4V3Fc5QIgbwVdXPlPeyOXtMvk4sAlQnFiyAdlvMD0pTQ%2FIU1NCEQ%3D')">
+    <img src="6.jpg" alt="Game 6">
+    <div class="game-name">Queen Of Bounty</div>
+  </div>
+  <div class="game-item" onclick="openGame('https://m.yziyu02by.com/54/index.html?ot=042E90C8-59BC-2D79-1D69-4C679B481F01&l=id&btt=1&ops=967a52129bf7ae15a99f3558c148ce07959784504jalat959784504jteaa&ao=13ncv%3D84bjhneh9%3Dpbz&or=15hipixr%3Dyg5nj01pp%3Drdb&__hv=2fMEYCIQDDXk20MmnvMHV4bwkqWThqal7uFM%2BP2055nfkebkmJfAIhAJ1fEEcg7zK8nw30hrFHQwRmAYMoVECgevGDFELm56zv')">
+    <img src="7.jpg" alt="Game 7">
+    <div class="game-name">Captain'S Bounty</div>
+  </div>
+  <div class="game-item" onclick="openGame('https://m.wo3yu1sti.com/60/index.html?ot=042E90C8-59BC-2D79-1D69-4C679B481F01&l=id&btt=1&ops=967a52129bf7ae15a99f3558c148ce07959784504jalat959784504jteaa&ao=20ujc%3D84iqoulo9%3Dwig&or=08abibqk%3Dd2sgc1srz%3Dkwu&__hv=2fMEQCIAF3E2IEHUgXOsutGPSWLHozQFuB1K4b%2Bx1yN5BO5e6CAiAz9MZNsgyHmoNTbvjJxZTmtGONmgt920h8OoLO%2Bx1drA%3D%3D')">
+    <img src="8.jpg" alt="Game 8">
+    <div class="game-name">Leprechaun Riches</div>
+  </div>
+  <div class="game-item" onclick="openGame('#')">
+    <img src="213.jpg" alt="Game 9">
+    <div class="game-name">Alibaba Cave Of Fortune</div>
+  </div>
+   <div class="game-item" onclick="openGame('https://m.5egytucuw.com/1786529/index.html?ot=042E90C8-59BC-2D79-1D69-4C679B481F01&l=id&btt=1&ops=967a52129bf7ae15a99f3558c148ce07959784504jalat959784504jteaa&ao=18sha%3D84gomsjm9%3Duge&or=05xyfynh%3D5jldyzhzb%3Dhtr&__hv=2fMEUCIBuRfvclmd4GuO8V6sq9sGuqvzdpwlxMg7%2BxmO9S2wU1AiEAs9lr3s0KP27pM0eIauPLAKzNt0%2B9fhpxQBLtZbqntfk%3D')">
+    <img src="10.jpg" alt="Game 1">
+    <div class="game-name">Rio Fantasia</div>
+  </div>
+  <div class="game-item" onclick="openGame('#')">
+    <img src="11.jpg" alt="Game 2">
+    <div class="game-name">Museum Mistery</div>
+  </div>
+  <div class="game-item" onclick="openGame('https://wl4.loobygamesonline.com/api/pgs/launch/pgs_89?data=145c060048e8549566d7e53485f100d95c1af63473e12d299f410830205b297081035359e4881a0670ea0c8f5e28ff090d37a5b7a06a8a3dfed20b6f251152f1e0d0c9e4f286711a7bdbfdf1a434ac9831b56921ce79264d2e7a8147c261072acfebbf2da391ea8f1b7ee3c38ef5905ff92c6dc605a5d6ccaccc06e5a8589872856a35ba96bb744c6cf8cf09a4e53e65fe663c2ae39c32beb246075664eb528bb5e77556454f288adb90c24394d008beaae3a75505ec858a78fa5f890ddd8621143d46c77a0ad4c03faaae1dc2f16f4db5b7627c61a9c4ec985adbaf3a3deb085605df88ca36631e25760f27c9fcce02f1717ad57195228ce3e3d8332e401d3ebcbd68bdb05474fafc590e0172f52d292301b0f8bc138e867c7f7f915d9bc9d272f87eb2d6570f060844c9b6d44ec0de14d227e96bad8be6f31b2afd844aca88a81e974e396e4ff0896d1192d530931ced661ab5051d0cc4431a9769e838a0a587b373bb4cb2821f78b0ddc0d1cc4cf5dc085d7ea69d1c911064b539f7a296a85248814e5cb92e1c3bc6694e5639f81c0f2eede477cfe5ec7351654b012eecda1fc10b68d1b86f2ac8b0de75ba27e278e7ea31cf2f6aa08b52d94dc130c40877ba555553aa5f515b2faf580eff0334da25f05eacc3b09cc2e69479fb27cdc9e02d31e3bcdd396f6a5258f0f40d4475dd2b744e17451786db06f19f54e9689c47157ac492552264d42b9280d5a1213995cc7fc2376717d7189bc046edef0e51708a090171d4709d53bf7ec2b4c4e77f4bc0bf9e66e585b28cd4c1f7c117953ed4627ca7b54a174cff3435acc64427bbdca10a48f5bfa7d9daf0bd48ec457afe9d0276a6e169a0c61fbe8381df3262a713ad14399f4821aca4779edb3e7bdf9e15ac4f8a4ddcd7b696c8927590e80134ee25a818ba411f4a95efd925ad7c9747c40e2055a2db6fb6843bb85b9adf020544f21966266b22dbd575e7bbb778c68c6f554ad6bd2d240d68e1c12da7062bad5d07d065f53972b501b4e69991d4baf049ccb7a0d59abcd11c5caa2dd580b7468acc4d98398a085a0bd5c1e5f6c77db2f880487c58281473854f084380dbc4804813e7553b16f6fefc87a884c9cb6296b55d8141b5ecf75ce1837ab3a468f43917fe4a208381c2b5405eb764ad81bd156b96d7334e96b457ec71361b753425c8bc19dca993a251b5a00e897d52239813012ca156f809f03e9e01d0be752c953b7a4cfe4c329fcd640aa0d1e098b48414fb7aca6c9020bcef77bb8c290189f3213a7f54b213b29d84f6ed29375e56a3a2661746ab285bac25b3860a647cda82623cc42bdfe217b918e53416034cebb3e078f15820943f87d6fceb19f8ce492d85a522bf2fe074f4005ab71536d9f1f0750f85f85860b9b9dd0a572b9ba34eb08a80855d9c55a7eb802bb53e946c495e08b140e44a5540cce3343a504eef350bd8ad2863855c25a133daa42db5439272455f84cb655e433e6621df8b38c0197f48600ba8da121396de60327c6ef7b9f537b6faa33526f3299a5ad3958911e629df0dd57af91cf10fcbe5f885c884e0ec7d33c0e3663b02d1941052cb8006d7fd1393694987ea76c59c5dab9ea1567aa60962c47c6d5906867317771becb228177801103b2b3cf12f38e41027bd6278a56d1da16b06a974512979171a908c12217f479de15e5b317a61185ff976a692b28d15ac36a5badc3d5db60fd1e5ef5278e8c0e4574d12a922449a7e286d7977bc4885ddc2f98d2ae20945603cf8d8bfb8ad4eacf6694411a06b93e6d4c90b0ea2e040')">
+    <img src="112.jpg" alt="Game 3">
+    <div class="game-name">Lucky Neko</div>
+  </div>
+  <div class="game-item" onclick="openGame('#')">
+    <img src="13.jpg" alt="Game 4">
+    <div class="game-name">Dragons Treauses Quest</div>
+  </div>
+  <div class="game-item" onclick="openGame('#')">
+    <img src="14.jpg" alt="Game 5">
+    <div class="game-name">Jack Of Giant Hunter</div>
+  </div>
+  <div class="game-item" onclick="openGame('#')">
+    <img src="15.jpg" alt="Game 6">
+    <div class="game-name">Doomsday Rampage</div>
+  </div>
+  <div class="game-item" onclick="openGame('#')">
+    <img src="16.jpg" alt="Game 7">
+    <div class="game-name">Incan Wonders</div>
+  </div>
+  <div class="game-item" onclick="openGame('#')">
+    <img src="17.jpg" alt="Game 8">
+    <div class="game-name">Dienz Frenzy Spins</div>
+  </div>
+  <div class="game-item" onclick="openGame('game9.html')">
+    <img src="18.jpg" alt="Game 9">
+    <div class="game-name">Dead Mans Riches</div>
+  </div>
+   <div class="game-item" onclick="openGame('#')">
+    <img src="19.jpg" alt="Game 1">
+    <div class="game-name">Galaxy Miner</div>
+  </div>
+  <div class="game-item" onclick="openGame('#')">
+    <img src="20.jpg" alt="Game 2">
+    <div class="game-name">Dragons Treasure Quest</div>
+  </div>
+  <div class="game-item" onclick="openGame('#')">
+    <img src="21.jpg" alt="Game 3">
+    <div class="game-name">Cash Mania</div>
+  </div>
+</div>
+<!-- Start of LiveChat (www.livechat.com) code -->
+<script>
+    window.__lc = window.__lc || {};
+    window.__lc.license = 19429410;
+    window.__lc.integration_name = "manual_channels";
+    window.__lc.product_name = "livechat";
+    ;(function(n,t,c){function i(n){return e._h?e._h.apply(null,n):e._q.push(n)}var e={_q:[],_h:null,_v:"2.0",on:function(){i(["on",c.call(arguments)])},once:function(){i(["once",c.call(arguments)])},off:function(){i(["off",c.call(arguments)])},get:function(){if(!e._h)throw new Error("[LiveChatWidget] You can't use getters before load.");return i(["get",c.call(arguments)])},call:function(){i(["call",c.call(arguments)])},init:function(){var n=t.createElement("script");n.async=!0,n.type="text/javascript",n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};!n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
+</script>
+<noscript><a href="https://www.livechat.com/chat-with/19429410/" rel="nofollow">Chat with us</a>, powered by <a href="https://www.livechat.com/?welcome" rel="noopener nofollow" target="_blank">LiveChat</a></noscript>
+<!-- End of LiveChat code -->
+
+<script>
+function openGame(url){
+    window.location.href = url;
+}
+</script>
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+  <a href="beranda.html" class="nav-item">
+    <i class="fas fa-home"></i>
+    Beranda
+  </a>
+
+  <a href="deposit.html" class="nav-item">
+    <i class="fas fa-wallet"></i>
+    Deposit / WD
+  </a>
+
+  <a href="https://direct.lc.chat/19429410/" class="nav-item">
+    <i class="fas fa-comments"></i>
+    Live Chat
+  </a>
+
+  <a href="akun.html" class="nav-item">
+    <i class="fas fa-user"></i>
+    Akun
+  </a>
+</div>
+
+<script>
+/* SLIDER AUTO */
+const slides=document.querySelector(".slides");
+const imgs=document.querySelectorAll(".slides img");
+let idx=0;
+setInterval(()=>{
+idx=(idx+1)%imgs.length;
+slides.style.transform=`translateX(-${idx*100}%)`;
+},3000);
+
+
+</script>
+
+</body>
+</html>

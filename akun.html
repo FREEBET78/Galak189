@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Akun | Galak189</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#fff;
+  color:#111;
+  padding-top:70px;
+  padding-bottom:70px;
+}
+
+/* TOPBAR */
+.topbar{
+  position:fixed;
+  top:0;left:0;right:0;
+  height:60px;
+  background:#111;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:1000;
+}
+.menu-btn{position:absolute;left:15px;font-size:32px;color:#fff}
+
+.topbar img{height:55px}
+
+/* SECTION */
+.container{
+  padding:18px;
+}
+
+/* TITLE */
+.gold-title{
+  color:#ffd700;
+  font-weight:bold;
+  font-size:18px;
+  margin-bottom:12px;
+}
+
+/* INFO BOX */
+.info-box{
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:12px;
+  margin-bottom:15px;
+  font-size:14px;
+}
+.info-row{
+  margin-bottom:6px;
+}
+
+/* NOTE */
+.note{
+  font-size:12px;
+  color:#666;
+  margin-bottom:18px;
+}
+
+/* FORM */
+input{
+  width:100%;
+  padding:12px;
+  margin-bottom:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  font-size:14px;
+}
+
+.save-btn{
+  width:100%;
+  padding:14px;
+  background: linear-gradient(135deg,#ffcc66,#ff9800,#ffd700);
+  border:none;
+  border-radius:10px;
+  font-weight:bold;
+  font-size:16px;
+  cursor:pointer;
+}
+
+/* BOTTOM NAV */
+.bottom-nav{
+  position:fixed;
+  bottom:0;left:0;right:0;
+  height:65px;
+  background:linear-gradient(135deg,#ffcc66,#ff9800,#ffd700);
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+}
+.bottom-nav a{
+  text-decoration:none;
+  color:#fff;
+  font-size:12px;
+  text-align:center;
+}
+.bottom-nav i{
+  font-size:22px;
+  display:block;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+    <i class="fas fa-bars menu-btn"></i>
+  <img src="logo.png">
+</div>
+
+<div class="container">
+
+  <!-- DETAIL AKUN -->
+  <div class="gold-title">Detail Akun</div>
+
+  <div class="info-box">
+    <div class="info-row"><strong>Nama Lengkap:</strong> <span id="nama">-</span></div>
+    <div class="info-row"><strong>Nomor HP:</strong> <span id="telp">-</span></div>
+    <div class="info-row"><strong>Email:</strong> <span id="email">-</span></div>
+  </div>
+
+  <div class="note">
+    *Jika email tidak terisi pada saat pendaftaran, harap hubungi Customer Service untuk melakukan pendaftaran email.
+  </div>
+
+  <!-- UBAH PASSWORD -->
+  <div class="gold-title">Ubah Kata Sandi</div>
+
+  <input type="password" id="oldpass" placeholder="Kata Sandi Saat Ini">
+  <input type="password" id="newpass" placeholder="Kata Sandi Baru">
+  <input type="password" id="confirmpass" placeholder="Konfirmasi Kata Sandi">
+
+  <button class="save-btn" onclick="ubahPassword()">Simpan</button>
+
+</div>
+
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+  <a href="beranda.html"><i class="fas fa-home"></i>Beranda</a>
+  <a href="deposit.html"><i class="fas fa-wallet"></i>Deposit / WD</a>
+  <a href="https://direct.lc.chat/19429410/"><i class="fas fa-comments"></i>Live Chat</a>
+  <a href="akun.html"><i class="fas fa-user"></i>Akun</a>
+</div>
+
+<!-- Start of LiveChat (www.livechat.com) code -->
+<script>
+    window.__lc = window.__lc || {};
+    window.__lc.license = 19429410;
+    window.__lc.integration_name = "manual_channels";
+    window.__lc.product_name = "livechat";
+    ;(function(n,t,c){function i(n){return e._h?e._h.apply(null,n):e._q.push(n)}var e={_q:[],_h:null,_v:"2.0",on:function(){i(["on",c.call(arguments)])},once:function(){i(["once",c.call(arguments)])},off:function(){i(["off",c.call(arguments)])},get:function(){if(!e._h)throw new Error("[LiveChatWidget] You can't use getters before load.");return i(["get",c.call(arguments)])},call:function(){i(["call",c.call(arguments)])},init:function(){var n=t.createElement("script");n.async=!0,n.type="text/javascript",n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};!n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
+</script>
+<noscript><a href="https://www.livechat.com/chat-with/19429410/" rel="nofollow">Chat with us</a>, powered by <a href="https://www.livechat.com/?welcome" rel="noopener nofollow" target="_blank">LiveChat</a></noscript>
+<!-- End of LiveChat code -->
+
+
+<script>
+const akun = JSON.parse(localStorage.getItem("akun"));
+
+if(!akun){
+  alert("Silahkan login terlebih dahulu");
+  location.href="index.html";
+}
+
+// TAMPILKAN DATA
+document.getElementById("nama").innerText = akun.nama || "NA";
+document.getElementById("telp").innerText = akun.telp || "NA";
+document.getElementById("email").innerText = akun.email || "NA";
+
+// UBAH PASSWORD
+function ubahPassword(){
+  const oldp = document.getElementById("oldpass").value;
+  const newp = document.getElementById("newpass").value;
+  const conf = document.getElementById("confirmpass").value;
+
+  if(oldp !== akun.password){
+    alert("Kata sandi saat ini salah");
+    return;
+  }
+  if(newp.length < 4){
+    alert("Kata sandi baru terlalu pendek");
+    return;
+  }
+  if(newp !== conf){
+    alert("Konfirmasi kata sandi tidak sama");
+    return;
+  }
+
+  akun.password = newp;
+  localStorage.setItem("akun", JSON.stringify(akun));
+  alert("Kata sandi berhasil diperbarui");
+}
+</script>
+
+</body>
+</html>
